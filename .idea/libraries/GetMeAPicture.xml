@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="GetMeAPicture">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/GetMeAPicture.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
